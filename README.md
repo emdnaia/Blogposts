@@ -2,6 +2,7 @@
 
 | Title | Website |
 |-------|---------|
+| A5: P0w3rl0g, another Local Privilege Escalation on macOS (CVE-2026-112674) | therealcoiffeur.com |
 | A7: SCHelper or how diagnostic logs lead to root on macOS (CVE-2026-112545) | therealcoiffeur.com |
 | A4: macOS Local Privilege Escalation from an unprivileged DumpPanic XPC message to a root file write (CVE-2026-113900) | therealcoiffeur.com |
 | A2: A 10 years old vulnerability, from TIOCSTI ioctl to root, macOS Local Privilege Escalation via com.apple.xpc.uscwoap (CVE-2026-112445) | therealcoiffeur.com |
